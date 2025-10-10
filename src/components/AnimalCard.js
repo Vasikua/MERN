@@ -48,12 +48,12 @@ function AnimalCard(props) {
                         </div>
                     </div>
                 )}
-                <img src={props.photo ? `/uploaded-photos/${props.photo}` : "/fallback.png"} className="card-img-top" alt={`${props.species} named ${props.name}`} />
+                <img src={props.photo ? `/uploaded-photo/${props.photo}` : "/fallback.png"} className="card-img-top" alt={`${props.species} named ${props.name}`} />
             </div>
             <div className="card-body">
                 {!isEditing && (
                     <>
-                        <h4>{props.name}</h4>
+                        <h1>{props.name}</h1>
                         <p className="text-muted small">{props.species}</p>
                         {!props.readOnly && (
                             <>

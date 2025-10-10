@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "npm-run-all --parallel ourwebpack ourserver",
     "ourwebpack": "webpack --config webpack.config.js --watch",
-    "ourserver": "nodemon server.js",
+    "ourserver": "nodemon server-compiled.js",
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"
   },
